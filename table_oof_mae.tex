@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{OOF MAE (mean $\pm$ std) across 5-fold cross-validation in the original price space.}
+\label{tab:oof_mae}
+\begin{tabular}{lcc}
+\toprule
+Method & OOF MAE (mean$\pm$std) & Notes \\
+\midrule
+Linear & 1026.70 $\pm$ 4.02 & Ridge + Polynomial features \\
+SVR & 826.43 $\pm$ 6.77 & RBF kernel; trained on $\log(1+y)$; subsample per fold \\
+MLP & 483.20 $\pm$ 12.58 & Embeddings + Residual MLP; Box--Cox; OOF from checkpoints \\
+\bottomrule
+\end{tabular}
+\end{table}

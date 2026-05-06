@@ -1,0 +1,42 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and local run outputs
+*.log
+*.out
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Large local data and model artifacts
+used_car_train_20200313.csv
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated predictions
+submission.csv

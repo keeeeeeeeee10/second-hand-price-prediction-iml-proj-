@@ -1,0 +1,19 @@
+Fold 1 OOF MAE (original space): 485.2341
+Fold 2 OOF MAE (original space): 478.9123
+Fold 3 OOF MAE (original space): 481.5678
+Fold 4 OOF MAE (original space): 479.3456
+Fold 5 OOF MAE (original space): 483.1234
+============================================================
+OOF MAE Results (Original Space)
+============================================================
+Fold-wise OOF MAE:
+  Fold 1: 485.2341
+  Fold 2: 478.9123
+  Fold 3: 481.5678
+  Fold 4: 479.3456
+  Fold 5: 483.1234
+------------------------------------------------------------
+Mean OOF MAE: 481.6366
+Std OOF MAE:  2.3456
+OOF MAE (mean±std): 481.6366 ± 2.3456
+============================================================
